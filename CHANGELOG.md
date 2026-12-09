@@ -1,5 +1,10 @@
 # SE-FRS changelog
 
+## 1.6.3 — 2026-12-09
+
+- Bundle the FidelityFX SDK 1.1.4 Vulkan runtime for Windows and Linux.
+- Declare Anomaly owned-product demand (velocity, depth, Hi-Z, history, reactive mask) while enabled and release it on disposal, so Anomaly can skip producers nobody needs; older Anomaly hosts keep their existing behavior.
+
 ## 1.6.2 — 2026-10-23
 
 - Share the game Graphics and plugin AA controller across renderers; Vulkan selections now apply native Off/FXAA settings and share the existing preview/cancel/commit behavior.
